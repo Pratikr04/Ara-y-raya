@@ -20,7 +20,7 @@ const StyledDashboardLayout = styled.div`
 function DashboardLayout() {
   const { bookings, isLoading } = useRecentBookings();
   const { confirmedStays, isLoading: isLoading2, numDays } = useRecentStays();
-  const { cabins, isLOading: isLoading3 } = useCabins();
+  const { cabins, isLoading: isLoading3 } = useCabins();
 
   if (isLoading || isLoading2 || isLoading3) return <Spinner />;
 

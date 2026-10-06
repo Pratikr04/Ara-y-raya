@@ -5,7 +5,7 @@ import { useNavigate } from "react-router-dom";
 import { useEffect } from "react";
 
 const FullPage = styled.div`
-  height: 1400vh;
+  height: 100vh;
   background-color: var() (--color-grey-50);
   display: flex;
   align-items: center;

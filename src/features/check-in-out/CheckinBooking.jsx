@@ -88,6 +88,7 @@ function CheckinBooking() {
         </Box>
       )}
       <Box>
+      {/* Check  */}
         <Checkbox
           checked={confirmPaid}
           onChange={() => setConfirmPaid((confirm) => !confirm)}

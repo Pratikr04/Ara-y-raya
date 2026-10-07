@@ -15,8 +15,6 @@ import { guests } from "./data-guests";
 //   breakfastPrice: 15,
 // }; david
 
-
-
 async function deleteGuests() {
   const { error } = await supabase.from("guests").delete().gt("id", 0);
   if (error) console.log(error.message);
@@ -102,7 +100,6 @@ async function createBookings() {
   if (error) console.log(error.message);
 }
 // extraPrice hasBreakfast
-
 
 function Uploader() {
   const [isLoading, setIsLoading] = useState(false);
